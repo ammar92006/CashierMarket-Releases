@@ -1,40 +1,43 @@
 {
     "$schema":  "https://schema.cashiermarket.com/update/v1/manifest.schema.json",
     "schema_version":  "1.0.0",
-    "manifest_id":  "cm-rel-v1.0.3.4-stable",
+    "manifest_id":  "cm-rel-v1.0.3.5-stable",
     "product":  "cashiermarket",
-    "version":  "1.0.3.4",
+    "version":  "1.0.3.5",
     "hotfix_revision":  1,
-    "build_number":  "20261226.1",
+    "build_number":  "20261231.1",
     "channel":  "stable",
     "mandatory":  false,
     "rollout_percentage":  100,
-    "title":  "تحديث كاشير ماركت (Cashier Market POS \u0026 ERP) v1.0.3.4",
-    "release_date":  "2026-12-26T17:50:51Z",
-    "previous_version":  "1.0.3.3",
+    "title":  "تحديث كاشير ماركت (Cashier Market POS \u0026 ERP) v1.0.3.5",
+    "release_date":  "2026-12-31T16:12:03Z",
+    "previous_version":  "1.0.3.4",
     "min_version_to_update":  "0.0.0.0",
-    "notes":  "• 🛠️ إصلاح تسجيل دخول حساب المدير ليظهر اسمه الكامل وكل القوائم وصلاحيات الإدارة فور فتح البرنامج\n• 🔒 إزالة حفظ كلمة مرور المدير كنص واضح والاكتفاء بالحفظ الآمن المشفّر لحماية بيانات المحل\n• 🛠️ تحسين سرعة وموثوقية ربط الجهاز بسيرفر التفعيل حتى يظهر ويُحدَّث تلقائياً في لوحة الإدارة",
+    "notes":  "• ✨ تطوير شاشة تسجيل الدخول بشكل عصري مع لوحة أرقام سريعة لرمز الدخول وتحية وساعة حية باسم محلك\n• ✨ تطوير الصفحة الرئيسية بإضافة نافذة استعلام السعر السريع وبحث فوري داخل القائمة الجانبية ومؤشر واضح لحالة النظام\n• ✨ إضافة أدوات سريعة في شاشة الأصناف لاستيراد الأصناف من إكسل وإدارة المقاسات والألوان والباقات والوصفات\n• 🛠️ إصلاح حفظ مجلد النسخ الاحتياطي المختار من الإعدادات واستخدامه تلقائياً عند أخذ نسخة احتياطية\n• 🛠️ إصلاح تسجيل دخول حساب المدير ليظهر اسمه الكامل وكل الصلاحيات والقوائم فور فتح البرنامج مع تعزيز حماية بيانات الدخول\n• 🎨 تحسين تناسق حقول الأرقام وعناوين الوحدات وتلميحات المساعدة في شاشة الأصناف والإعدادات في الوضع الفاتح والداكن",
     "whats_new":  [
-                      "🛠️ إصلاح تسجيل دخول حساب المدير ليظهر اسمه الكامل وكل القوائم وصلاحيات الإدارة فور فتح البرنامج",
-                      "🔒 إزالة حفظ كلمة مرور المدير كنص واضح والاكتفاء بالحفظ الآمن المشفّر لحماية بيانات المحل",
-                      "🛠️ تحسين سرعة وموثوقية ربط الجهاز بسيرفر التفعيل حتى يظهر ويُحدَّث تلقائياً في لوحة الإدارة"
+                      "✨ تطوير شاشة تسجيل الدخول بشكل عصري مع لوحة أرقام سريعة لرمز الدخول وتحية وساعة حية باسم محلك",
+                      "✨ تطوير الصفحة الرئيسية بإضافة نافذة استعلام السعر السريع وبحث فوري داخل القائمة الجانبية ومؤشر واضح لحالة النظام",
+                      "✨ إضافة أدوات سريعة في شاشة الأصناف لاستيراد الأصناف من إكسل وإدارة المقاسات والألوان والباقات والوصفات",
+                      "🛠️ إصلاح حفظ مجلد النسخ الاحتياطي المختار من الإعدادات واستخدامه تلقائياً عند أخذ نسخة احتياطية",
+                      "🛠️ إصلاح تسجيل دخول حساب المدير ليظهر اسمه الكامل وكل الصلاحيات والقوائم فور فتح البرنامج مع تعزيز حماية بيانات الدخول",
+                      "🎨 تحسين تناسق حقول الأرقام وعناوين الوحدات وتلميحات المساعدة في شاشة الأصناف والإعدادات في الوضع الفاتح والداكن"
                   ],
     "package":  {
                     "type":  "full_package",
                     "name":  "package.zip",
-                    "url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/package.zip",
-                    "sha256":  "805d40bb85fb361d24801d1a984e4cbcc9b11b9152be29a4ecb7d9a498a22989",
-                    "size":  76101919,
-                    "size_human":  "72.58 MB",
+                    "url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/package.zip",
+                    "sha256":  "921dc057a295fd565a0b403259287863a7aa6a430938f78639826b3a6ef57962",
+                    "size":  76120110,
+                    "size_human":  "72.59 MB",
                     "install_strategy":  "atomic_journal",
                     "requires_restart":  true
                 },
     "installer":  {
                       "type":  "full_setup",
-                      "name":  "CashierMarket_Setup_v1.0.3.4.exe",
-                      "url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/CashierMarket_Setup_v1.0.3.4.exe",
-                      "sha256":  "318c1f0bc452e9cbbb020cdc78da92409b0b2c038e50b4329f937f4ac140838c",
-                      "size":  126865520,
+                      "name":  "CashierMarket_Setup_v1.0.3.5.exe",
+                      "url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/CashierMarket_Setup_v1.0.3.5.exe",
+                      "sha256":  "351e998325f98a2c45a0ad6ea283f6070ee9fcaca49c67ceabd2db6bcb7def45",
+                      "size":  126869768,
                       "size_human":  "120.99 MB",
                       "silent_args":  "/SILENT /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS",
                       "requires_admin":  true
@@ -54,42 +57,42 @@
                                                       "name_ar":  "القناة المستقرة الرسمية",
                                                       "name_en":  "Official Stable Channel",
                                                       "is_recommended":  true,
-                                                      "latest_version":  "1.0.3.4",
-                                                      "release_tag":  "v1.0.3.4",
+                                                      "latest_version":  "1.0.3.5",
+                                                      "release_tag":  "v1.0.3.5",
                                                       "status":  "production-ready",
                                                       "description_ar":  "النسخ الرسمية المستقرة والمجربة لجميع الأنشطة التجارية ونقاط البيع اليومية.",
                                                       "description_en":  "Production-grade, highly tested releases recommended for daily operations.",
-                                                      "manifest_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/manifest.json",
-                                                      "package_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/package.zip",
-                                                      "installer_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/CashierMarket_Setup_v1.0.3.4.exe"
+                                                      "manifest_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/manifest.json",
+                                                      "package_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/package.zip",
+                                                      "installer_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/CashierMarket_Setup_v1.0.3.5.exe"
                                                   },
                                        "beta":  {
                                                     "channel_id":  "beta",
                                                     "name_ar":  "القناة التجريبية العامة",
                                                     "name_en":  "Public Beta Channel",
                                                     "is_recommended":  false,
-                                                    "latest_version":  "1.0.3.4",
-                                                    "release_tag":  "v1.0.3.4",
+                                                    "latest_version":  "1.0.3.5",
+                                                    "release_tag":  "v1.0.3.5",
                                                     "status":  "testing",
                                                     "description_ar":  "نسخ تجريبية تتضمن المميزات الجديدة قبل اعتمادها رسمياً.",
                                                     "description_en":  "Pre-release builds featuring upcoming tools for early testers.",
-                                                    "manifest_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/manifest.json",
-                                                    "package_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/package.zip",
-                                                    "installer_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/CashierMarket_Setup_v1.0.3.4.exe"
+                                                    "manifest_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/manifest.json",
+                                                    "package_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/package.zip",
+                                                    "installer_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/CashierMarket_Setup_v1.0.3.5.exe"
                                                 },
                                        "preview":  {
                                                        "channel_id":  "preview",
                                                        "name_ar":  "قناة المعاينة والتطوير",
                                                        "name_en":  "Developer Preview Channel",
                                                        "is_recommended":  false,
-                                                       "latest_version":  "1.0.3.4",
-                                                       "release_tag":  "v1.0.3.4",
+                                                       "latest_version":  "1.0.3.5",
+                                                       "release_tag":  "v1.0.3.5",
                                                        "status":  "experimental",
                                                        "description_ar":  "بناءات معاينة سريعة تتضمن تحديثات قيد التطوير المباشر.",
                                                        "description_en":  "Experimental bleeding-edge builds for developers and QA engineers.",
-                                                       "manifest_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/manifest.json",
-                                                       "package_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/package.zip",
-                                                       "installer_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/CashierMarket_Setup_v1.0.3.4.exe"
+                                                       "manifest_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/manifest.json",
+                                                       "package_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/package.zip",
+                                                       "installer_download_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/CashierMarket_Setup_v1.0.3.5.exe"
                                                    }
                                    }
                  },
@@ -109,8 +112,8 @@
                       },
     "distribution":  {
                          "github_repository":  "https://github.com/ammar92006/CashierMarket-Releases",
-                         "github_release_tag":  "v1.0.3.4",
-                         "manifest_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/manifest.json",
+                         "github_release_tag":  "v1.0.3.5",
+                         "manifest_url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/manifest.json",
                          "supabase_project_url":  "https://psxgumzygqfbqbwtweee.supabase.co",
                          "supabase_rpc_method":  "rpc_check_for_updates"
                      },
@@ -123,7 +126,7 @@
                           "localdb":  {
                                           "name":  "SqlLocalDB.msi",
                                           "version":  "17.0.4025.3",
-                                          "url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/SqlLocalDB.msi",
+                                          "url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/SqlLocalDB.msi",
                                           "sha256":  "0891bf47652d88f06d76a339a5db37ddc9c801d1e973e14b3b551609f1cfa4cb",
                                           "size":  68460544,
                                           "size_human":  "65.29 MB",
@@ -133,11 +136,11 @@
     "delta":  {
                   "type":  "cm-delta-v2",
                   "name":  "delta.zip",
-                  "url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.4/delta.zip",
-                  "sha256":  "925c976a9a961c282d07bac3c3d1b91d9f595b4a14432d1d0423617e0721f235",
-                  "size":  6948390,
-                  "size_human":  "6.63 MB",
-                  "base_version":  "1.0.3.3"
+                  "url":  "https://github.com/ammar92006/CashierMarket-Releases/releases/download/v1.0.3.5/delta.zip",
+                  "sha256":  "335fd2d53b5b49ccba27429c493d6c34253c7d64e740b01c39bc4e408b91a395",
+                  "size":  6997028,
+                  "size_human":  "6.67 MB",
+                  "base_version":  "1.0.3.4"
               },
-    "signature":  "DBPEEV/kOwkbMhj9XOAUZo++DcRGmvdLB1vPkWEJyaPvOyhgxeSoYaXchXzdXV1PdKElxRX/aJuGNMKzlFSDZSe9NEH6/uXxD5OwVLn4wxrrjL5AoXTg1V9vJaZcyuER9vQmUu5FHcY/VTxVGM0BmBjaihcgSpzYfx5IaHmK945dQL4dPBx8tJC5aqzx75ph2rMIJ0Pl7g8YPoPhaPcLNokK0My50805YG6JaD28wvnRKevRliMnAkwH6xlSCojZ7s52tZuVJN5p0CyDLdE0hy272QUIFmDwsZaYMtQFxcO64BBi16fHXzzTzuhkm6u3Vlx8Mm8gKNauXXOs72wSEQ=="
+    "signature":  "MNLhW5jSGONe2JyFgFvBEWNGCKQm3y1+E6OxWad9GpNmlaeEZwVRgGdJhJFAcHi3amUeKn4LkQR6lrSE3Emy1Mfzfiaqh2hf0dOlHju1ozgZvEmRAY5jQDjvxm6U5dJvJTxeuXa+lPDEsF2F7FAoj5+GfWwdUyoIRPbJXMPNmig51xoYDbzlf5AUIR6gWq0mCp9uwtkKOc+uakkEFpA/rfILT5Hrfr48cf2JYnbQE8BX8GvCVHK0xrMzDqy1lB2qCUUTBn6cOQXUkX3+lgONelk8Me1dfOBwI9nrQ02/z3QFqULBBiXIQlRSO9xxuaCywt8exsSD6NNADc0Hb5R3fg=="
 }
